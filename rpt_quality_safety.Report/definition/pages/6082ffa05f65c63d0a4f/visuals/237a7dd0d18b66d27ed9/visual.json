@@ -111,9 +111,8 @@
               "solid": {
                 "color": {
                   "expr": {
-                    "ThemeDataColor": {
-                      "ColorId": 0,
-                      "Percent": -0.5
+                    "Literal": {
+                      "Value": "'#8C99A6'"
                     }
                   }
                 }
@@ -236,5 +235,51 @@
       ]
     },
     "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "3e4b29e89b446c3c7f6c",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "dim_date"
+              }
+            },
+            "Property": "year_quarter"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "35c73ccf34d6dfb71bde",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "fact_unit_day"
+              }
+            },
+            "Property": "Falls Rate All Other Units"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "8e250c44c3215dc4d547",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "fact_unit_day"
+              }
+            },
+            "Property": "Falls Rate Medicine 4 West"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
   }
 }
