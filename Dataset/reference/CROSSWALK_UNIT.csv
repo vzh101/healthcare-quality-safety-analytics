@@ -1,0 +1,11 @@
+SOURCE_SYSTEM,SOURCE_DEPARTMENT_ID,ENTERPRISE_UNIT,FACILITY_NAME,HEALTH_SYSTEM,UNIT_TYPE
+A,1010047,Medicine 4 West,Liberty Center City Hospital,Liberty Health,Medicine
+A,1010052,Surgery 5 North,Liberty Center City Hospital,Liberty Health,Surgery
+A,1010061,Cardiology 3 East,Liberty Center City Hospital,Liberty Health,Cardiology
+A,1010075,Medical ICU,Liberty Center City Hospital,Liberty Health,ICU
+A,2020011,Medicine 2 South,Liberty Northeast Hospital,Liberty Health,Medicine
+A,2020019,Surgery 3 North,Liberty Northeast Hospital,Liberty Health,Surgery
+B,MED4W,Medicine 4 West (VR),Valley Regional Medical Center,Valley Regional,Medicine
+B,CARD3E,Cardiology 3 East (VR),Valley Regional Medical Center,Valley Regional,Cardiology
+B,SURG6W,Surgery 6 West (VR),Valley Regional Medical Center,Valley Regional,Surgery
+B,ICU1,Intensive Care Unit (VR),Valley Regional Medical Center,Valley Regional,ICU

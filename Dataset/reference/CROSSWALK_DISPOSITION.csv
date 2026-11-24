@@ -1,0 +1,14 @@
+SOURCE_SYSTEM,SOURCE_CODE,STANDARD_CODE,STANDARD_DISPOSITION
+A,01,01,Home / Self-care
+A,06,06,Home Health
+A,03,03,Skilled Nursing Facility
+A,62,62,Inpatient Rehab
+A,02,02,Transfer to Acute Care
+A,07,07,Left Against Medical Advice
+A,20,20,Expired
+B,Home,01,Home / Self-care
+B,Home Health,06,Home Health
+B,SNF,03,Skilled Nursing Facility
+B,Rehab,62,Inpatient Rehab
+B,Transfer,02,Transfer to Acute Care
+B,Expired,20,Expired

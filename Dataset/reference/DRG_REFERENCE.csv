@@ -1,0 +1,12 @@
+DRG_CODE,DRG_DESCRIPTION,SERVICE_LINE,GMLOS,DRG_WEIGHT
+291,Heart Failure and Shock w MCC,Cardiology,3.9,1.24
+247,Perc Cardiovasc Proc w Drug-Eluting Stent w/o MCC,Cardiology,1.9,1.89
+871,Septicemia w/o MV >96 Hours w MCC,Medicine,4.6,1.87
+194,Simple Pneumonia and Pleurisy w CC,Medicine,3.0,0.87
+190,COPD w MCC,Medicine,3.3,1.07
+683,Renal Failure w CC,Medicine,3.4,0.86
+378,GI Hemorrhage w CC,Medicine,3.0,0.96
+065,Intracranial Hemorrhage or Cerebral Infarction w CC,Neurology,3.0,1.03
+470,Major Hip and Knee Joint Replacement w/o MCC,Orthopedics,2.0,1.9
+330,Major Small and Large Bowel Procedures w CC,General Surgery,5.2,1.65
+207,Respiratory System Dx w Ventilator Support >96 Hours,Pulmonary/Critical Care,12.0,5.6

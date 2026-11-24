@@ -1,0 +1,9 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definitionProperties/2.0.0/schema.json",
+  "version": "4.0",
+  "datasetReference": {
+    "byConnection": {
+      "connectionString": "Data Source=\"powerbi://api.powerbi.com/v1.0/myorg/DL Portfolio - Jefferson Demo (synthetic data)\";initial catalog=sm_quality_safety;access mode=readonly;integrated security=ClaimsToken;semanticmodelid=2fca6b3f-b3df-4cbb-a2b4-fc650a7d08c1"
+    }
+  }
+}
