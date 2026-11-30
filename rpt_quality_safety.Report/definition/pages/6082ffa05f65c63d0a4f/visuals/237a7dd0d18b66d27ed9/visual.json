@@ -235,51 +235,5 @@
       ]
     },
     "drillFilterOtherVisuals": true
-  },
-  "filterConfig": {
-    "filters": [
-      {
-        "name": "6050fe361aed5a62fd9c",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "dim_date"
-              }
-            },
-            "Property": "year_quarter"
-          }
-        },
-        "type": "Categorical"
-      },
-      {
-        "name": "b5815ae928e121dc59ae",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "fact_unit_day"
-              }
-            },
-            "Property": "Falls Rate Medicine 4 West"
-          }
-        },
-        "type": "Advanced"
-      },
-      {
-        "name": "2038ec4fe1d521001f76",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "fact_unit_day"
-              }
-            },
-            "Property": "Falls Rate All Other Units"
-          }
-        },
-        "type": "Advanced"
-      }
-    ]
   }
 }
