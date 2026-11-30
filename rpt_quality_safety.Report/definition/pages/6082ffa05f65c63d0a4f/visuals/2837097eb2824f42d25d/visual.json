@@ -1,0 +1,347 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "2837097eb2824f42d25d",
+  "position": {
+    "x": 654,
+    "y": 467,
+    "z": 9000,
+    "height": 244,
+    "width": 594,
+    "tabOrder": 9000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_unit"
+                    }
+                  },
+                  "Property": "enterprise_unit"
+                }
+              },
+              "queryRef": "dim_unit.enterprise_unit",
+              "nativeQueryRef": "Unit",
+              "displayName": "Unit"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_safety_event"
+                    }
+                  },
+                  "Property": "Patient Days"
+                }
+              },
+              "queryRef": "fact_safety_event.Patient Days",
+              "nativeQueryRef": "Patient Days"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_safety_event"
+                    }
+                  },
+                  "Property": "Falls with Injury"
+                }
+              },
+              "queryRef": "fact_safety_event.Falls with Injury",
+              "nativeQueryRef": "Falls",
+              "displayName": "Falls"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_safety_event"
+                    }
+                  },
+                  "Property": "Falls per 1,000 Patient Days"
+                }
+              },
+              "queryRef": "fact_safety_event.Falls per 1,000 Patient Days",
+              "nativeQueryRef": "Falls Rate",
+              "displayName": "Falls Rate"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_safety_event"
+                    }
+                  },
+                  "Property": "HAPI per 1,000 Patient Days"
+                }
+              },
+              "queryRef": "fact_safety_event.HAPI per 1,000 Patient Days",
+              "nativeQueryRef": "HAPI Rate",
+              "displayName": "HAPI Rate"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_safety_event"
+                    }
+                  },
+                  "Property": "CLABSI per 1,000 Line Days"
+                }
+              },
+              "queryRef": "fact_safety_event.CLABSI per 1,000 Line Days",
+              "nativeQueryRef": "CLABSI Rate",
+              "displayName": "CLABSI Rate"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "fact_safety_event"
+                  }
+                },
+                "Property": "Falls per 1,000 Patient Days"
+              }
+            },
+            "direction": "Descending"
+          }
+        ]
+      }
+    },
+    "objects": {
+      "columnFormatting": [
+        {
+          "properties": {
+            "dataBars": {
+              "minValue": {
+                "expr": {
+                  "Literal": {
+                    "Value": "0D"
+                  }
+                }
+              },
+              "maxValue": {
+                "expr": {
+                  "Literal": {
+                    "Value": "2D"
+                  }
+                }
+              },
+              "positiveColor": {
+                "solid": {
+                  "color": {
+                    "expr": {
+                      "Literal": {
+                        "Value": "'#F2B8BF'"
+                      }
+                    }
+                  }
+                }
+              },
+              "negativeColor": {
+                "solid": {
+                  "color": {
+                    "expr": {
+                      "Literal": {
+                        "Value": "'minColor'"
+                      }
+                    }
+                  }
+                }
+              },
+              "axisColor": {
+                "solid": {
+                  "color": {
+                    "expr": {
+                      "Literal": {
+                        "Value": "'#FFFFFF'"
+                      }
+                    }
+                  }
+                }
+              },
+              "reverseDirection": {
+                "expr": {
+                  "Literal": {
+                    "Value": "false"
+                  }
+                }
+              },
+              "hideText": {
+                "expr": {
+                  "Literal": {
+                    "Value": "false"
+                  }
+                }
+              },
+              "totalMatchingOption": {
+                "expr": {
+                  "Literal": {
+                    "Value": "1L"
+                  }
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "fact_safety_event.Falls per 1,000 Patient Days"
+          }
+        }
+      ],
+      "grid": [
+        {
+          "properties": {
+            "gridHorizontal": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "rowPadding": {
+              "expr": {
+                "Literal": {
+                  "Value": "1D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "values": [
+        {
+          "properties": {
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "9D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "22fed4bc5941e8ba5b07",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "dim_unit"
+              }
+            },
+            "Property": "enterprise_unit"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "50da258c17e7ee4adc84",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "fact_safety_event"
+              }
+            },
+            "Property": "Patient Days"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "f6f17a1de0644a5b3bdc",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "fact_safety_event"
+              }
+            },
+            "Property": "Falls with Injury"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "63b5ad8e780aae73d29c",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "fact_safety_event"
+              }
+            },
+            "Property": "Falls per 1,000 Patient Days"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "5be917f5500178b43fd6",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "fact_safety_event"
+              }
+            },
+            "Property": "HAPI per 1,000 Patient Days"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "e76ffb6247f1d9f4db74",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "fact_safety_event"
+              }
+            },
+            "Property": "CLABSI per 1,000 Line Days"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
+  }
+}
