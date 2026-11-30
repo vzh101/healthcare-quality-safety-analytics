@@ -1,5 +1,5 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "fd4ab881d8b68075c03c",
   "position": {
     "x": 32,
@@ -27,8 +27,9 @@
                 }
               },
               "queryRef": "dim_drg.service_line",
-              "nativeQueryRef": "service_line",
-              "active": true
+              "nativeQueryRef": "Service Line",
+              "active": true,
+              "displayName": "Service Line"
             }
           ]
         },

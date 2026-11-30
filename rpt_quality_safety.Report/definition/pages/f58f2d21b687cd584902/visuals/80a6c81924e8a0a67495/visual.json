@@ -1,5 +1,5 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "80a6c81924e8a0a67495",
   "position": {
     "x": 654,
@@ -27,8 +27,9 @@
                 }
               },
               "queryRef": "dim_unit.health_system",
-              "nativeQueryRef": "health_system",
-              "active": true
+              "nativeQueryRef": "Health System",
+              "active": true,
+              "displayName": "Health System"
             }
           ]
         },

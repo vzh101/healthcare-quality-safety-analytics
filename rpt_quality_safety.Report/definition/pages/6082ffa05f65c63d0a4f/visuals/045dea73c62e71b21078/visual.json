@@ -2,8 +2,8 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "045dea73c62e71b21078",
   "position": {
-    "x": 654,
-    "y": 196,
+    "x": 642.16781186489879,
+    "y": 195.55727604116262,
     "z": 7000,
     "height": 244,
     "width": 594,
@@ -27,8 +27,9 @@
                 }
               },
               "queryRef": "dim_unit.enterprise_unit",
-              "nativeQueryRef": "enterprise_unit",
-              "active": true
+              "nativeQueryRef": "Enterprise Unit",
+              "active": true,
+              "displayName": "Enterprise Unit"
             }
           ]
         },

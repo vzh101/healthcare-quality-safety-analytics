@@ -27,8 +27,9 @@
                 }
               },
               "queryRef": "dim_drg.service_line",
-              "nativeQueryRef": "service_line",
-              "active": true
+              "nativeQueryRef": "Service Line",
+              "active": true,
+              "displayName": "Service Line"
             }
           ]
         },

@@ -1,0 +1,334 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "30ce3fa18dfee2f83783",
+  "position": {
+    "x": 32,
+    "y": 467,
+    "z": 7001,
+    "height": 219,
+    "width": 594,
+    "tabOrder": 7001
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_unit"
+                    }
+                  },
+                  "Property": "health_system"
+                }
+              },
+              "queryRef": "dim_unit.health_system",
+              "nativeQueryRef": "Health System",
+              "displayName": "Health System"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_encounter"
+                    }
+                  },
+                  "Property": "Discharges"
+                }
+              },
+              "queryRef": "fact_encounter.Discharges",
+              "nativeQueryRef": "Discharges"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_encounter"
+                    }
+                  },
+                  "Property": "Average LOS"
+                }
+              },
+              "queryRef": "fact_encounter.Average LOS",
+              "nativeQueryRef": "Avg LOS",
+              "displayName": "Avg LOS"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_encounter"
+                    }
+                  },
+                  "Property": "LOS O/E Ratio"
+                }
+              },
+              "queryRef": "fact_encounter.LOS O/E Ratio",
+              "nativeQueryRef": "LOS O/E",
+              "displayName": "LOS O/E"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_encounter"
+                    }
+                  },
+                  "Property": "Readmission Rate 30d"
+                }
+              },
+              "queryRef": "fact_encounter.Readmission Rate 30d",
+              "nativeQueryRef": "30-Day Readmit",
+              "displayName": "30-Day Readmit"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_encounter"
+                    }
+                  },
+                  "Property": "Mortality Rate"
+                }
+              },
+              "queryRef": "fact_encounter.Mortality Rate",
+              "nativeQueryRef": "Mortality",
+              "displayName": "Mortality"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "total": [
+        {
+          "properties": {
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "11D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "columnHeaders": [
+        {
+          "properties": {
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "11D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "grid": [
+        {
+          "properties": {
+            "rowPadding": {
+              "expr": {
+                "Literal": {
+                  "Value": "6D"
+                }
+              }
+            },
+            "gridHorizontal": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "gridHorizontalColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "ThemeDataColor": {
+                      "ColorId": 0,
+                      "Percent": -0.2
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ],
+      "columnWidth": [
+        {
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "117.89199628982257D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "dim_unit.health_system"
+          }
+        },
+        {
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "92.24933107292865D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "fact_encounter.Discharges"
+          }
+        },
+        {
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "77.57066452408412D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "fact_encounter.Average LOS"
+          }
+        },
+        {
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "69.9267375509367D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "fact_encounter.LOS O/E Ratio"
+          }
+        },
+        {
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "79.6066637275349D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "fact_encounter.Mortality Rate"
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'The Tradeoff: Liberty Discharges Faster, Valley Sees Fewer Returns'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "a46e54f2fdfe22f920d9",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "dim_unit"
+              }
+            },
+            "Property": "health_system"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "2b4c368f0af388d01d2c",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "fact_encounter"
+              }
+            },
+            "Property": "Discharges"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "ace3540b14896b4f988d",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "fact_encounter"
+              }
+            },
+            "Property": "Average LOS"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "58f711714ea773c13fe0",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "fact_encounter"
+              }
+            },
+            "Property": "LOS O/E Ratio"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "f6b4761c345e2ae5e2a5",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "fact_encounter"
+              }
+            },
+            "Property": "Mortality Rate"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
+  }
+}
