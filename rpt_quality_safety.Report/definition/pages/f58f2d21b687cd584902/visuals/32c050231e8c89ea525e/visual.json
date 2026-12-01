@@ -389,48 +389,6 @@
             }
           ]
         }
-      },
-      {
-        "name": "52bf985a886de1898345",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "dim_date"
-              }
-            },
-            "Property": "year_month"
-          }
-        },
-        "type": "Categorical"
-      },
-      {
-        "name": "d154809a039f9859faae",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "fact_encounter"
-              }
-            },
-            "Property": "Readmission Rate 30d"
-          }
-        },
-        "type": "Advanced"
-      },
-      {
-        "name": "96f940d4f2b63b23cc48",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "fact_encounter"
-              }
-            },
-            "Property": "Readmission Rate Single-System View"
-          }
-        },
-        "type": "Advanced"
       }
     ]
   }
