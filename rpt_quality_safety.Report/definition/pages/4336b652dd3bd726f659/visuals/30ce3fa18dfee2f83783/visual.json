@@ -4,10 +4,10 @@
   "position": {
     "x": 32,
     "y": 467,
-    "z": 7001,
+    "z": 8000,
     "height": 219,
     "width": 594,
-    "tabOrder": 7001
+    "tabOrder": 8000
   },
   "visual": {
     "visualType": "tableEx",
@@ -256,79 +256,5 @@
       ]
     },
     "drillFilterOtherVisuals": true
-  },
-  "filterConfig": {
-    "filters": [
-      {
-        "name": "a46e54f2fdfe22f920d9",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "dim_unit"
-              }
-            },
-            "Property": "health_system"
-          }
-        },
-        "type": "Categorical"
-      },
-      {
-        "name": "2b4c368f0af388d01d2c",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "fact_encounter"
-              }
-            },
-            "Property": "Discharges"
-          }
-        },
-        "type": "Advanced"
-      },
-      {
-        "name": "ace3540b14896b4f988d",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "fact_encounter"
-              }
-            },
-            "Property": "Average LOS"
-          }
-        },
-        "type": "Advanced"
-      },
-      {
-        "name": "58f711714ea773c13fe0",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "fact_encounter"
-              }
-            },
-            "Property": "LOS O/E Ratio"
-          }
-        },
-        "type": "Advanced"
-      },
-      {
-        "name": "f6b4761c345e2ae5e2a5",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "fact_encounter"
-              }
-            },
-            "Property": "Mortality Rate"
-          }
-        },
-        "type": "Advanced"
-      }
-    ]
   }
 }
