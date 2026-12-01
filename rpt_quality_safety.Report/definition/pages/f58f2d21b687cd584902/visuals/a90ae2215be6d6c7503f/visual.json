@@ -1,5 +1,5 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "a90ae2215be6d6c7503f",
   "position": {
     "x": 24,
@@ -19,7 +19,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "Liberty Health + Valley Regional | Synthetic data | Jul 2024 to Aug 2026",
+                    "value": "Liberty Health + Valley Regional | Synthetic data | Discharges Jul 2024 to Aug 2026 (30-day follow-up required)",
                     "textStyle": {
                       "color": "#e1e8f0"
                     }
