@@ -146,6 +146,13 @@
                   "Value": "'What Needs Attention'"
                 }
               }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "12D"
+                }
+              }
             }
           }
         }
