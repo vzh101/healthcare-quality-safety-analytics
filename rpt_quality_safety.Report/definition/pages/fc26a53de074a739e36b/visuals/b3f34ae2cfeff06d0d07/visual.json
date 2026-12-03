@@ -1,0 +1,124 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "b3f34ae2cfeff06d0d07",
+  "position": {
+    "x": 654.35533322575441,
+    "y": 464.7410037114733,
+    "z": 20004,
+    "height": 223.07568178150717,
+    "width": 596.72744876553168,
+    "tabOrder": 20004
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "How to Read This Page",
+                    "textStyle": {
+                      "fontWeight": "bold",
+                      "fontSize": "12pt",
+                      "color": "#1b365d"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Needs attention (red):",
+                    "textStyle": {
+                      "fontWeight": "bold",
+                      "color": "#666666"
+                    }
+                  },
+                  {
+                    "value": " a High or Medium severity check found issues. Act on these first."
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Monitor (amber):",
+                    "textStyle": {
+                      "fontWeight": "bold"
+                    }
+                  },
+                  {
+                    "value": " a Low severity check found issues. Watch the trend."
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "OK (green): ",
+                    "textStyle": {
+                      "fontWeight": "bold"
+                    }
+                  },
+                  {
+                    "value": "the check ran and found nothing."
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Information (gray): ",
+                    "textStyle": {
+                      "fontWeight": "bold"
+                    }
+                  },
+                  {
+                    "value": "context, not a problem, such as patients found in both systems."
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Severity:",
+                    "textStyle": {
+                      "fontWeight": "bold"
+                    }
+                  },
+                  {
+                    "value": " High means numbers on the report could be wrong or missing. Medium means records are mislabeled or grouped wrong. Low means minor gaps that don't change the results."
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "How it runs:",
+                    "textStyle": {
+                      "fontWeight": "bold"
+                    }
+                  },
+                  {
+                    "value": " 8 checks run for each health system every time the Silver notebook runs. Issue counts are records, except the lag check, which counts days."
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}
