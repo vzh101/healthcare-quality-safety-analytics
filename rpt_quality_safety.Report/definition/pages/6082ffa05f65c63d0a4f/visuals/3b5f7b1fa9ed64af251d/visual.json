@@ -1,13 +1,13 @@
 {
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
-  "name": "5a5382a366437c76e42f",
+  "name": "3b5f7b1fa9ed64af251d",
   "position": {
-    "x": 776,
-    "y": 16,
-    "z": 20000,
-    "height": 30,
-    "width": 480,
-    "tabOrder": 20000
+    "x": 706.40632564143937,
+    "y": 15.801194126190092,
+    "z": 9001,
+    "height": 29.743424237534292,
+    "width": 549.32386638696141,
+    "tabOrder": 9001
   },
   "visual": {
     "visualType": "pageNavigator",
@@ -338,22 +338,6 @@
                 }
               }
             }
-          }
-        }
-      ],
-      "pages": [
-        {
-          "properties": {
-            "showPage": {
-              "expr": {
-                "Literal": {
-                  "Value": "true"
-                }
-              }
-            }
-          },
-          "selector": {
-            "id": "4336b652dd3bd726f659"
           }
         }
       ]

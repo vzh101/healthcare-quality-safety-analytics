@@ -1,5 +1,5 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "985dcc8bf2911a18e45c",
   "position": {
     "x": 654,
@@ -226,5 +226,93 @@
       ]
     },
     "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "2dd6d1ed135d71d1e643",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "dim_drg"
+              }
+            },
+            "Property": "service_line"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "32ea42659fd8254876bf",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "fact_encounter"
+              }
+            },
+            "Property": "Index Discharges"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "1428cd649148ec9bc09a",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "fact_encounter"
+              }
+            },
+            "Property": "Readmission Rate 30d"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "7a0b91300750504b18e6",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "fact_encounter"
+              }
+            },
+            "Property": "Readmission Rate Single-System View"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "7516a67d140b7374e97b",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "fact_encounter"
+              }
+            },
+            "Property": "Hidden Readmission Gap"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "3de7446bc292469c1148",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "fact_encounter"
+              }
+            },
+            "Property": "Cross-System Readmissions"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
   }
 }
