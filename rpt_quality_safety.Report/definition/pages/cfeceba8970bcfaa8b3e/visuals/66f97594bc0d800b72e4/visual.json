@@ -19,7 +19,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "How to Use",
+                    "value": "Data Trust",
                     "textStyle": {
                       "fontWeight": "bold",
                       "fontSize": "11pt",
@@ -31,10 +31,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "Hover over any chart for exact values. All data is synthetic.",
-                    "textStyle": {
-                      "fontSize": "9pt"
-                    }
+                    "value": "8 data quality checks per health system, what needs attention, and who fixes it."
                   }
                 ]
               }

@@ -5,7 +5,7 @@
     "x": 654.35533322575441,
     "y": 463.81152170405034,
     "z": 9000,
-    "height": 224.93464579635307,
+    "height": 235.15894787800548,
     "width": 597.65693077295464,
     "tabOrder": 9000
   },
@@ -25,13 +25,6 @@
                       "fontSize": "11pt",
                       "color": "#1b365d"
                     }
-                  }
-                ]
-              },
-              {
-                "textRuns": [
-                  {
-                    "value": ""
                   }
                 ]
               },
@@ -145,6 +138,24 @@
                     "textStyle": {
                       "fontSize": "9pt",
                       "color": "#666666"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Unmapped discharge code:",
+                    "textStyle": {
+                      "fontWeight": "bold",
+                      "fontSize": "9pt",
+                      "color": "#666666"
+                    }
+                  },
+                  {
+                    "value": " 238 Valley stays coded \"AMA\" are missing from the disposition crosswalk, so 232 are counted as index discharges. Impact is under 0.1 point on readmission rates; the hidden gap is unchanged.",
+                    "textStyle": {
+                      "fontSize": "9pt"
                     }
                   }
                 ]

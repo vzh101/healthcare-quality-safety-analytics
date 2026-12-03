@@ -4,10 +4,10 @@
   "position": {
     "x": 31.602388252380184,
     "y": 451.72825560755206,
-    "z": 20003,
+    "z": 9000,
     "height": 244.45376795223495,
     "width": 593.9390027432629,
-    "tabOrder": 20003
+    "tabOrder": 9000
   },
   "visual": {
     "visualType": "pivotTable",
@@ -337,56 +337,5 @@
       ]
     },
     "drillFilterOtherVisuals": true
-  },
-  "filterConfig": {
-    "filters": [
-      {
-        "name": "c3493302bded3805d141",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "dq_scorecard"
-              }
-            },
-            "Property": "check_name"
-          }
-        },
-        "type": "Categorical"
-      },
-      {
-        "name": "b5610aa4f97ab7d54389",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "dq_scorecard"
-              }
-            },
-            "Property": "health_system"
-          }
-        },
-        "type": "Categorical"
-      },
-      {
-        "name": "b577d4ae0d7be7e57190",
-        "field": {
-          "Aggregation": {
-            "Expression": {
-              "Column": {
-                "Expression": {
-                  "SourceRef": {
-                    "Entity": "dq_scorecard"
-                  }
-                },
-                "Property": "issue_count"
-              }
-            },
-            "Function": 0
-          }
-        },
-        "type": "Advanced"
-      }
-    ]
   }
 }

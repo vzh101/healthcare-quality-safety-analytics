@@ -79,7 +79,16 @@
                     }
                   },
                   {
-                    "value": ": cleaned and unified. Patients matched across both systems into one enterprise patient ID, codes mapped to one standard, and a 16-check data quality scorecard.",
+                    "value": ": cleaned and unified. Patients matched across both systems into one enterprise patient ID, codes mapped to one standard, and a 16-check data quality scorecard, s",
+                    "textStyle": {
+                      "color": "#666666"
+                    }
+                  },
+                  {
+                    "value": "hown on the Data Trust page"
+                  },
+                  {
+                    "value": ".",
                     "textStyle": {
                       "color": "#666666"
                     }
@@ -113,7 +122,7 @@
                     }
                   },
                   {
-                    "value": ": Direct Lake, with 24 documented DAX (Data Analysis Expressions) measures shared by every visual.",
+                    "value": ": Direct Lake, with 29 documented DAX (Data Analysis Expressions) measures shared by every visual.",
                     "textStyle": {
                       "color": "#666666"
                     }
