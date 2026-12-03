@@ -15,7 +15,7 @@ When health systems merge, each hospital often keeps its own Epic instance. Each
 - Which units show a rising safety signal, measured the same way across systems?
 - When a source system stops sending data during a migration, how do we avoid reporting "zero events" as good news?
 
-This project builds that unified view end to end: raw files from two systems, a medallion pipeline, a documented semantic model, and a four-page Power BI report.
+This project builds that unified view end to end: raw files from two systems, a medallion pipeline, a documented semantic model, and a five-page Power BI report.
 
 ---
 
@@ -28,6 +28,7 @@ This project builds that unified view end to end: raw files from two systems, a 
 | **Migration gap** | Valley Regional safety data stops after **June 2026**. The model shows those months as **blank, not zero**, so a data gap is never mistaken for a perfect quarter. |
 | **Length of stay vs. readmissions** | Liberty discharges faster (LOS O/E 1.03 vs. 1.14) but has a higher readmission rate (16.07% vs. 14.99%). |
 | **Sepsis bundle compliance** | Improved from **56% to 66%** over two years. |
+| **Data quality** | 16 checks (8 per health system); 4 need attention. The scorecard caught 238 Valley stays coded "AMA" (left against medical advice) missing from the crosswalk, so 232 slip into the readmission index. Impact: under 0.1 point, gap unchanged. |
 
 LOS O/E = observed length of stay divided by expected length of stay for the DRG (Diagnosis-Related Group).
 
@@ -42,18 +43,18 @@ flowchart LR
     R["Reference<br/>crosswalks + DRG"] --> B
     B["Bronze<br/>raw tables as-is<br/>+ audit columns"] --> SV
     SV["Silver<br/>cleaned and unified<br/>patient matching<br/>16-check DQ scorecard"] --> G
-    G["Gold<br/>star schema<br/>6 dimensions, 3 facts"] --> M
-    M["Semantic model<br/>Direct Lake<br/>24 documented DAX measures"] --> P
-    P["Power BI report<br/>4 pages"]
+    G["Gold<br/>star schema<br/>6 dimensions, 3 facts<br/>+ DQ scorecard"] --> M
+    M["Semantic model<br/>Direct Lake<br/>29 documented DAX measures"] --> P
+    P["Power BI report<br/>5 pages"]
 ```
 
 | Layer | Notebook | What happens |
 |---|---|---|
 | **Bronze** | `nb_01_bronze_load` | Loads 14 raw tables from both systems exactly as received, with source system and load time recorded. |
 | **Silver** | `nb_02_silver` | Prefixes IDs by source system to prevent collisions, normalizes names, parses both date formats, maps units, dispositions, sex, and event types through crosswalks, removes duplicate events, and builds an **enterprise patient ID** by matching patients across systems. A data quality summary table (`silver.dq_summary`) runs 16 checks. |
-| **Gold** | `nb_03_gold` | Builds the star schema: `dim_date`, `dim_unit`, `dim_patient`, `dim_drg`, `dim_disposition`, `dim_event_type`, `fact_encounter`, `fact_safety_event`, `fact_unit_day`. Flags index discharges and 30-day readmissions at either system, and reconciles counts back to Silver. |
-| **Semantic model** | `sm_quality_safety` | Direct Lake model on the Gold tables. 24 DAX (Data Analysis Expressions) measures, each with a plain-English description, organized into Readmissions, Patient Safety, and Encounters and Outcomes folders. |
-| **Report** | `rpt_quality_safety` | Four pages: Readmissions, Patient Safety, Outcomes, and About (sources, pipeline, metric definitions, known limitations). Saved as a Power BI Project (`.pbip`) so every page and visual is version controlled as text. |
+| **Gold** | `nb_03_gold` | Builds the star schema: `dim_date`, `dim_unit`, `dim_patient`, `dim_drg`, `dim_disposition`, `dim_event_type`, `fact_encounter`, `fact_safety_event`, `fact_unit_day`. Flags index discharges and 30-day readmissions at either system, reconciles counts back to Silver, and publishes `dq_scorecard` for the Data Trust page. |
+| **Semantic model** | `sm_quality_safety` | Direct Lake model on the Gold tables. 29 DAX (Data Analysis Expressions) measures, each with a plain-English description, organized into Readmissions, Patient Safety, Encounters and Outcomes, and Data Quality folders. |
+| **Report** | `rpt_quality_safety` | Five pages: Readmissions, Patient Safety, Outcomes, Data Trust (data quality scorecard with owners for each issue), and About (sources, pipeline, metric definitions, known limitations). Saved as a Power BI Project (`.pbip`) so every page and visual is version controlled as text. |
 
 ---
 
@@ -129,6 +130,7 @@ Everything from the raw files onward, the Bronze, Silver, and Gold pipeline, the
 - Each encounter is assigned to its discharging unit for the whole stay (real data would use ADT (Admission, Discharge, Transfer) events).
 - LOS O/E adjusts for DRG only. Mortality is not risk adjusted.
 - Cross-system readmissions depend on patient matching; missed matches would understate the gap.
+- Valley's "AMA" discharge code is not yet in the disposition crosswalk, so 232 Valley stays are counted as index discharges (impact under 0.1 point on readmission rates). The fix is one crosswalk row.
 - DRG benchmarks are approximate and for demonstration only.
 
 ---
